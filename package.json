@@ -2,21 +2,25 @@
 	"name": "jwt-tutorial",
 	"version": "1.0.0",
 	"description": "JWT tutorial",
+	"license": "MIT",
+	"homepage": "https://github.com/noltron000/BEW-1-2_jwt-tutorial#readme",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/noltron000/BEW-1-2_jwt-tutorial.git"
+	},
+	"bugs": {
+		"url": "https://github.com/noltron000/BEW-1-2_jwt-tutorial/issues"
+	},
+	"author": {
+		"name": "Nolan Kovacik",
+		"email": "noltron000@gmail.com",
+		"url": "https://nebuloid.dev/"
+	},
 	"main": "server.js",
 	"scripts": {
 		"test": "echo \"Error: no test specified\" && exit 1",
 		"start": "node server.js"
 	},
-	"repository": {
-		"type": "git",
-		"url": "git+https://github.com/noltron000/BEW-1-2_jwt-tutorial.git"
-	},
-	"author": "Nolan Kovacik",
-	"license": "MIT",
-	"bugs": {
-		"url": "https://github.com/noltron000/BEW-1-2_jwt-tutorial/issues"
-	},
-	"homepage": "https://github.com/noltron000/BEW-1-2_jwt-tutorial#readme",
 	"dependencies": {
 		"bcryptjs": "^2.4.3",
 		"body-parser": "^1.18.3",
